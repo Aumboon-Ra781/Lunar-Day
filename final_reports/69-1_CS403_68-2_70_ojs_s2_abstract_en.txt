@@ -1,3 +1,20 @@
 การพัฒนาเว็บแอปพลิเคชันสำหรับประเมินความเสี่ยงเบื้องต้นจากภาพลิ่มเลือดประจำเดือนด้วยเทคนิคการเรียนรู้เชิงลึก
 A Web-Based Application for Preliminary Risk Assessment of Menstrual Blood Clots Using Deep Learning
-	This project aims to develop a web application for preliminary risk assessment based on images of menstrual blood clots by applying deep learning techniques in combination with clinical data assessment based on the standardized PALM-COEIN criteria. The clinical assessment criteria were medically validated by an obstetrician-gynecologist specialist from Thammasat University Hospital. For the development of the image segmentation model, a dataset comprising 5,339 images was used for training and testing under the U-Net architecture. The experimental design compared the performance of four feature extraction backbone architectures: DenseNet121, ResNet50, EfficientNet-B0, and InceptionResNetV2. Model performance was evaluated using key metrics, including Recall, Precision, Dice Score, and Intersection over Union (IoU), together with an analysis of learning trends. The experimental results indicated that the InceptionResNetV2 model with a learning rate of 0.00001, combined with the Weighted Cross-Entropy loss function, was the most suitable model, achieving a Recall of 0.9222 and a Dice Score of 0.8964. These results demonstrate its ability to comprehensively detect abnormalities and reduce the occurrence of false-negative results. Finally, the selected model was integrated as a core component of the web application to support preliminary risk screening and promote appropriate health management based on academic and clinical principles.
+
+This project aims to develop a web application for preliminary risk assessment based on
+images of menstrual blood clots by applying deep learning techniques in combination with 
+clinical data assessment based on the standardized PALM-COEIN criteria. The clinical 
+assessment criteria were medically validated by an obstetrician-gynecologist specialist 
+from Thammasat University Hospital. For the development of the image segmentation model,
+a dataset comprising 5,339 images was used for training and testing under the U-Net 
+architecture. The experimental design compared the performance of four feature extraction 
+backbone architectures: DenseNet121, ResNet50, EfficientNet-B0, and InceptionResNetV2.
+Model performance was evaluated using key metrics, including Recall, Precision, Dice Score,
+and Intersection over Union (IoU), together with an analysis of learning trends. 
+The experimental results indicated that the InceptionResNetV2 model with a learning rate of 
+0.00001, combined with the Weighted Cross-Entropy loss function, was the most suitable model,
+achieving a Recall of 0.9222 and a Dice Score of 0.8964.These results demonstrate its ability 
+to comprehensively detect abnormalities and reduce the occurrence of false-negative results. 
+Finally, the selected model was integrated as a core component of the web application to 
+support preliminary risk screening and promote appropriate health management based on academic 
+and clinical principles.
