@@ -252,7 +252,7 @@ docker compose version
 เปิด Terminal แล้วใช้คำสั่ง
 
 ```Terminal
-git clone https://github.com/yourmenis/Lunar-Day.git
+git clone https://github.com/ComSciThammasatU-CSAR/2569-1-cs403-final-submission-68-2_70_ojs-s2.git
 cd Lunar-Day
 ```
 
